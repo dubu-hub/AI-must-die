@@ -1,0 +1,265 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_base.webp" id="lantern_base"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_distant_tower_1.webp" id="lantern_distant_tower_1"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_distant_tower_1_shadow.webp" id="lantern_distant_tower_1_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_distant_tower_2.webp" id="lantern_distant_tower_2"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_distant_tower_2_shadow.webp" id="lantern_distant_tower_2_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_distant_tower_3.webp" id="lantern_distant_tower_3"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_distant_tower_3_shadow.webp" id="lantern_distant_tower_3_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_distant_tower_4.webp" id="lantern_distant_tower_4"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_distant_tower_4_shadow.webp" id="lantern_distant_tower_4_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_distant_tower_5.webp" id="lantern_distant_tower_5"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_distant_tower_5_shadow.webp" id="lantern_distant_tower_5_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_pavilion_1.webp" id="lantern_pavilion_1"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_pavilion_1_shadow.webp" id="lantern_pavilion_1_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_pavilion_2.webp" id="lantern_pavilion_2"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_pavilion_2_shadow.webp" id="lantern_pavilion_2_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_pavilion_3.webp" id="lantern_pavilion_3"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_pavilion_3_shadow.webp" id="lantern_pavilion_3_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_pavilion_4.webp" id="lantern_pavilion_4"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_pavilion_4_shadow.webp" id="lantern_pavilion_4_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_pavilion_5.webp" id="lantern_pavilion_5"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_pavilion_5_shadow.webp" id="lantern_pavilion_5_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_hall.webp" id="lantern_hall"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_hall_shadow.webp" id="lantern_hall_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_right_hall.webp" id="lantern_right_hall"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_right_hall_shadow.webp" id="lantern_right_hall_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_gate_left.webp" id="lantern_gate_left"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_gate_left_shadow.webp" id="lantern_gate_left_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_gate_right.webp" id="lantern_gate_right"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_gate_right_shadow.webp" id="lantern_gate_right_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_roof.webp" id="lantern_roof"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_roof_shadow.webp" id="lantern_roof_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_balcony.webp" id="lantern_balcony"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/lantern_balcony_shadow.webp" id="lantern_balcony_shadow"]
+
+[node name="lantern" type="Node2D"]
+
+[node name="Sky" type="Sprite2D" parent="."]
+centered = false
+texture = ExtResource("lantern_base")
+
+[node name="lantern_distant_tower_1" type="Node2D" parent="."]
+position = Vector2(128, 530)
+metadata/parallax = 3.00
+
+[node name="Art" type="Sprite2D" parent="lantern_distant_tower_1"]
+centered = false
+texture = ExtResource("lantern_distant_tower_1")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_distant_tower_1/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.54, 0.72)
+texture = ExtResource("lantern_distant_tower_1_shadow")
+
+[node name="lantern_distant_tower_2" type="Node2D" parent="."]
+position = Vector2(466, 433)
+metadata/parallax = 3.50
+
+[node name="Art" type="Sprite2D" parent="lantern_distant_tower_2"]
+centered = false
+texture = ExtResource("lantern_distant_tower_2")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_distant_tower_2/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.63, 0.84)
+texture = ExtResource("lantern_distant_tower_2_shadow")
+
+[node name="lantern_distant_tower_3" type="Node2D" parent="."]
+position = Vector2(788, 469)
+metadata/parallax = 4.00
+
+[node name="Art" type="Sprite2D" parent="lantern_distant_tower_3"]
+centered = false
+texture = ExtResource("lantern_distant_tower_3")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_distant_tower_3/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.72, 0.96)
+texture = ExtResource("lantern_distant_tower_3_shadow")
+
+[node name="lantern_distant_tower_4" type="Node2D" parent="."]
+position = Vector2(983, 500)
+metadata/parallax = 4.50
+
+[node name="Art" type="Sprite2D" parent="lantern_distant_tower_4"]
+centered = false
+texture = ExtResource("lantern_distant_tower_4")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_distant_tower_4/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.81, 1.08)
+texture = ExtResource("lantern_distant_tower_4_shadow")
+
+[node name="lantern_distant_tower_5" type="Node2D" parent="."]
+position = Vector2(1499, 391)
+metadata/parallax = 5.00
+
+[node name="Art" type="Sprite2D" parent="lantern_distant_tower_5"]
+centered = false
+texture = ExtResource("lantern_distant_tower_5")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_distant_tower_5/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.90, 1.20)
+texture = ExtResource("lantern_distant_tower_5_shadow")
+
+[node name="lantern_pavilion_1" type="Node2D" parent="."]
+position = Vector2(-12, 597)
+metadata/parallax = 7.00
+
+[node name="Art" type="Sprite2D" parent="lantern_pavilion_1"]
+centered = false
+texture = ExtResource("lantern_pavilion_1")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_pavilion_1/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(1.26, 1.68)
+texture = ExtResource("lantern_pavilion_1_shadow")
+
+[node name="lantern_pavilion_2" type="Node2D" parent="."]
+position = Vector2(195, 618)
+metadata/parallax = 7.50
+
+[node name="Art" type="Sprite2D" parent="lantern_pavilion_2"]
+centered = false
+texture = ExtResource("lantern_pavilion_2")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_pavilion_2/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(1.35, 1.80)
+texture = ExtResource("lantern_pavilion_2_shadow")
+
+[node name="lantern_pavilion_3" type="Node2D" parent="."]
+position = Vector2(610, 613)
+metadata/parallax = 8.00
+
+[node name="Art" type="Sprite2D" parent="lantern_pavilion_3"]
+centered = false
+texture = ExtResource("lantern_pavilion_3")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_pavilion_3/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(1.44, 1.92)
+texture = ExtResource("lantern_pavilion_3_shadow")
+
+[node name="lantern_pavilion_4" type="Node2D" parent="."]
+position = Vector2(820, 602)
+metadata/parallax = 8.50
+
+[node name="Art" type="Sprite2D" parent="lantern_pavilion_4"]
+centered = false
+texture = ExtResource("lantern_pavilion_4")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_pavilion_4/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(1.53, 2.04)
+texture = ExtResource("lantern_pavilion_4_shadow")
+
+[node name="lantern_pavilion_5" type="Node2D" parent="."]
+position = Vector2(1040, 595)
+metadata/parallax = 9.00
+
+[node name="Art" type="Sprite2D" parent="lantern_pavilion_5"]
+centered = false
+texture = ExtResource("lantern_pavilion_5")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_pavilion_5/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(1.62, 2.16)
+texture = ExtResource("lantern_pavilion_5_shadow")
+
+[node name="lantern_hall" type="Node2D" parent="."]
+position = Vector2(993, 380)
+metadata/parallax = 13.00
+
+[node name="Art" type="Sprite2D" parent="lantern_hall"]
+centered = false
+texture = ExtResource("lantern_hall")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_hall/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(2.34, 3.12)
+texture = ExtResource("lantern_hall_shadow")
+
+[node name="lantern_right_hall" type="Node2D" parent="."]
+position = Vector2(1460, 433)
+metadata/parallax = 14.00
+
+[node name="Art" type="Sprite2D" parent="lantern_right_hall"]
+centered = false
+texture = ExtResource("lantern_right_hall")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_right_hall/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(2.52, 3.36)
+texture = ExtResource("lantern_right_hall_shadow")
+
+[node name="lantern_gate_left" type="Node2D" parent="."]
+position = Vector2(-1, 92)
+metadata/parallax = 20.00
+
+[node name="Art" type="Sprite2D" parent="lantern_gate_left"]
+centered = false
+texture = ExtResource("lantern_gate_left")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_gate_left/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.60, 4.80)
+texture = ExtResource("lantern_gate_left_shadow")
+
+[node name="lantern_gate_right" type="Node2D" parent="."]
+position = Vector2(1441, 91)
+metadata/parallax = 20.00
+
+[node name="Art" type="Sprite2D" parent="lantern_gate_right"]
+centered = false
+texture = ExtResource("lantern_gate_right")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_gate_right/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.60, 4.80)
+texture = ExtResource("lantern_gate_right_shadow")
+
+[node name="lantern_roof" type="Node2D" parent="."]
+position = Vector2(-12, -12)
+metadata/parallax = 20.00
+
+[node name="Art" type="Sprite2D" parent="lantern_roof"]
+centered = false
+texture = ExtResource("lantern_roof")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_roof/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.60, 4.80)
+texture = ExtResource("lantern_roof_shadow")
+
+[node name="lantern_balcony" type="Node2D" parent="."]
+position = Vector2(-12, 780)
+metadata/parallax = 22.00
+
+[node name="Art" type="Sprite2D" parent="lantern_balcony"]
+centered = false
+texture = ExtResource("lantern_balcony")
+
+[node name="Shadow" type="Sprite2D" parent="lantern_balcony/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.96, 5.28)
+texture = ExtResource("lantern_balcony_shadow")

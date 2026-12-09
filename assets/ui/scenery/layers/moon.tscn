@@ -1,0 +1,505 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_base.webp" id="moon_base"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_horizon_1.webp" id="moon_horizon_1"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_horizon_1_shadow.webp" id="moon_horizon_1_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_horizon_2.webp" id="moon_horizon_2"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_horizon_2_shadow.webp" id="moon_horizon_2_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_horizon_3.webp" id="moon_horizon_3"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_horizon_3_shadow.webp" id="moon_horizon_3_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_horizon_4.webp" id="moon_horizon_4"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_horizon_4_shadow.webp" id="moon_horizon_4_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_horizon_5.webp" id="moon_horizon_5"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_horizon_5_shadow.webp" id="moon_horizon_5_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_1.webp" id="moon_distant_hall_1"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_1_shadow.webp" id="moon_distant_hall_1_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_2.webp" id="moon_distant_hall_2"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_2_shadow.webp" id="moon_distant_hall_2_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_3.webp" id="moon_distant_hall_3"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_3_shadow.webp" id="moon_distant_hall_3_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_4.webp" id="moon_distant_hall_4"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_4_shadow.webp" id="moon_distant_hall_4_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_5.webp" id="moon_distant_hall_5"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_5_shadow.webp" id="moon_distant_hall_5_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_6.webp" id="moon_distant_hall_6"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_6_shadow.webp" id="moon_distant_hall_6_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_7.webp" id="moon_distant_hall_7"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_distant_hall_7_shadow.webp" id="moon_distant_hall_7_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_tower.webp" id="moon_tower"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_tower_shadow.webp" id="moon_tower_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_1.webp" id="moon_hall_1"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_1_shadow.webp" id="moon_hall_1_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_2.webp" id="moon_hall_2"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_2_shadow.webp" id="moon_hall_2_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_3.webp" id="moon_hall_3"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_3_shadow.webp" id="moon_hall_3_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_4.webp" id="moon_hall_4"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_4_shadow.webp" id="moon_hall_4_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_5.webp" id="moon_hall_5"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_5_shadow.webp" id="moon_hall_5_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_6.webp" id="moon_hall_6"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_6_shadow.webp" id="moon_hall_6_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_7.webp" id="moon_hall_7"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_7_shadow.webp" id="moon_hall_7_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_left_pavilion.webp" id="moon_left_pavilion"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_left_pavilion_shadow.webp" id="moon_left_pavilion_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_9.webp" id="moon_hall_9"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_9_shadow.webp" id="moon_hall_9_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_10.webp" id="moon_hall_10"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_10_shadow.webp" id="moon_hall_10_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_right_pavilion.webp" id="moon_right_pavilion"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_right_pavilion_shadow.webp" id="moon_right_pavilion_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_12.webp" id="moon_hall_12"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_12_shadow.webp" id="moon_hall_12_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_13.webp" id="moon_hall_13"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_13_shadow.webp" id="moon_hall_13_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_14.webp" id="moon_hall_14"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_14_shadow.webp" id="moon_hall_14_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_15.webp" id="moon_hall_15"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_15_shadow.webp" id="moon_hall_15_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_16.webp" id="moon_hall_16"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_16_shadow.webp" id="moon_hall_16_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_17.webp" id="moon_hall_17"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_hall_17_shadow.webp" id="moon_hall_17_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_wall.webp" id="moon_wall"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/moon_wall_shadow.webp" id="moon_wall_shadow"]
+
+[node name="moon" type="Node2D"]
+
+[node name="Sky" type="Sprite2D" parent="."]
+centered = false
+texture = ExtResource("moon_base")
+
+[node name="moon_horizon_1" type="Node2D" parent="."]
+position = Vector2(-12, 560)
+metadata/parallax = 2.00
+
+[node name="Art" type="Sprite2D" parent="moon_horizon_1"]
+centered = false
+texture = ExtResource("moon_horizon_1")
+
+[node name="Shadow" type="Sprite2D" parent="moon_horizon_1/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.36, 0.48)
+texture = ExtResource("moon_horizon_1_shadow")
+
+[node name="moon_horizon_2" type="Node2D" parent="."]
+position = Vector2(208, 534)
+metadata/parallax = 2.24
+
+[node name="Art" type="Sprite2D" parent="moon_horizon_2"]
+centered = false
+texture = ExtResource("moon_horizon_2")
+
+[node name="Shadow" type="Sprite2D" parent="moon_horizon_2/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.40, 0.54)
+texture = ExtResource("moon_horizon_2_shadow")
+
+[node name="moon_horizon_3" type="Node2D" parent="."]
+position = Vector2(658, 522)
+metadata/parallax = 2.48
+
+[node name="Art" type="Sprite2D" parent="moon_horizon_3"]
+centered = false
+texture = ExtResource("moon_horizon_3")
+
+[node name="Shadow" type="Sprite2D" parent="moon_horizon_3/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.45, 0.60)
+texture = ExtResource("moon_horizon_3_shadow")
+
+[node name="moon_horizon_4" type="Node2D" parent="."]
+position = Vector2(874, 541)
+metadata/parallax = 2.72
+
+[node name="Art" type="Sprite2D" parent="moon_horizon_4"]
+centered = false
+texture = ExtResource("moon_horizon_4")
+
+[node name="Shadow" type="Sprite2D" parent="moon_horizon_4/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.49, 0.65)
+texture = ExtResource("moon_horizon_4_shadow")
+
+[node name="moon_horizon_5" type="Node2D" parent="."]
+position = Vector2(1499, 451)
+metadata/parallax = 2.96
+
+[node name="Art" type="Sprite2D" parent="moon_horizon_5"]
+centered = false
+texture = ExtResource("moon_horizon_5")
+
+[node name="Shadow" type="Sprite2D" parent="moon_horizon_5/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.53, 0.71)
+texture = ExtResource("moon_horizon_5_shadow")
+
+[node name="moon_distant_hall_1" type="Node2D" parent="."]
+position = Vector2(44, 568)
+metadata/parallax = 4.00
+
+[node name="Art" type="Sprite2D" parent="moon_distant_hall_1"]
+centered = false
+texture = ExtResource("moon_distant_hall_1")
+
+[node name="Shadow" type="Sprite2D" parent="moon_distant_hall_1/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.72, 0.96)
+texture = ExtResource("moon_distant_hall_1_shadow")
+
+[node name="moon_distant_hall_2" type="Node2D" parent="."]
+position = Vector2(396, 567)
+metadata/parallax = 4.18
+
+[node name="Art" type="Sprite2D" parent="moon_distant_hall_2"]
+centered = false
+texture = ExtResource("moon_distant_hall_2")
+
+[node name="Shadow" type="Sprite2D" parent="moon_distant_hall_2/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.75, 1.00)
+texture = ExtResource("moon_distant_hall_2_shadow")
+
+[node name="moon_distant_hall_3" type="Node2D" parent="."]
+position = Vector2(119, 576)
+metadata/parallax = 4.36
+
+[node name="Art" type="Sprite2D" parent="moon_distant_hall_3"]
+centered = false
+texture = ExtResource("moon_distant_hall_3")
+
+[node name="Shadow" type="Sprite2D" parent="moon_distant_hall_3/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.78, 1.05)
+texture = ExtResource("moon_distant_hall_3_shadow")
+
+[node name="moon_distant_hall_4" type="Node2D" parent="."]
+position = Vector2(284, 585)
+metadata/parallax = 4.54
+
+[node name="Art" type="Sprite2D" parent="moon_distant_hall_4"]
+centered = false
+texture = ExtResource("moon_distant_hall_4")
+
+[node name="Shadow" type="Sprite2D" parent="moon_distant_hall_4/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.82, 1.09)
+texture = ExtResource("moon_distant_hall_4_shadow")
+
+[node name="moon_distant_hall_5" type="Node2D" parent="."]
+position = Vector2(635, 609)
+metadata/parallax = 4.72
+
+[node name="Art" type="Sprite2D" parent="moon_distant_hall_5"]
+centered = false
+texture = ExtResource("moon_distant_hall_5")
+
+[node name="Shadow" type="Sprite2D" parent="moon_distant_hall_5/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.85, 1.13)
+texture = ExtResource("moon_distant_hall_5_shadow")
+
+[node name="moon_distant_hall_6" type="Node2D" parent="."]
+position = Vector2(375, 622)
+metadata/parallax = 4.90
+
+[node name="Art" type="Sprite2D" parent="moon_distant_hall_6"]
+centered = false
+texture = ExtResource("moon_distant_hall_6")
+
+[node name="Shadow" type="Sprite2D" parent="moon_distant_hall_6/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.88, 1.18)
+texture = ExtResource("moon_distant_hall_6_shadow")
+
+[node name="moon_distant_hall_7" type="Node2D" parent="."]
+position = Vector2(259, 625)
+metadata/parallax = 5.08
+
+[node name="Art" type="Sprite2D" parent="moon_distant_hall_7"]
+centered = false
+texture = ExtResource("moon_distant_hall_7")
+
+[node name="Shadow" type="Sprite2D" parent="moon_distant_hall_7/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.91, 1.22)
+texture = ExtResource("moon_distant_hall_7_shadow")
+
+[node name="moon_tower" type="Node2D" parent="."]
+position = Vector2(1005, 51)
+metadata/parallax = 10.00
+
+[node name="Art" type="Sprite2D" parent="moon_tower"]
+centered = false
+texture = ExtResource("moon_tower")
+
+[node name="Shadow" type="Sprite2D" parent="moon_tower/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(1.80, 2.40)
+texture = ExtResource("moon_tower_shadow")
+
+[node name="moon_hall_1" type="Node2D" parent="."]
+position = Vector2(856, 610)
+metadata/parallax = 11.57
+
+[node name="Art" type="Sprite2D" parent="moon_hall_1"]
+centered = false
+texture = ExtResource("moon_hall_1")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_1/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(2.08, 2.78)
+texture = ExtResource("moon_hall_1_shadow")
+
+[node name="moon_hall_2" type="Node2D" parent="."]
+position = Vector2(-12, 596)
+metadata/parallax = 11.20
+
+[node name="Art" type="Sprite2D" parent="moon_hall_2"]
+centered = false
+texture = ExtResource("moon_hall_2")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_2/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(2.02, 2.69)
+texture = ExtResource("moon_hall_2_shadow")
+
+[node name="moon_hall_3" type="Node2D" parent="."]
+position = Vector2(-10, 614)
+metadata/parallax = 12.55
+
+[node name="Art" type="Sprite2D" parent="moon_hall_3"]
+centered = false
+texture = ExtResource("moon_hall_3")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_3/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(2.26, 3.01)
+texture = ExtResource("moon_hall_3_shadow")
+
+[node name="moon_hall_4" type="Node2D" parent="."]
+position = Vector2(94, 618)
+metadata/parallax = 13.00
+
+[node name="Art" type="Sprite2D" parent="moon_hall_4"]
+centered = false
+texture = ExtResource("moon_hall_4")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_4/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(2.34, 3.12)
+texture = ExtResource("moon_hall_4_shadow")
+
+[node name="moon_hall_5" type="Node2D" parent="."]
+position = Vector2(235, 628)
+metadata/parallax = 13.22
+
+[node name="Art" type="Sprite2D" parent="moon_hall_5"]
+centered = false
+texture = ExtResource("moon_hall_5")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_5/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(2.38, 3.17)
+texture = ExtResource("moon_hall_5_shadow")
+
+[node name="moon_hall_6" type="Node2D" parent="."]
+position = Vector2(421, 587)
+metadata/parallax = 11.80
+
+[node name="Art" type="Sprite2D" parent="moon_hall_6"]
+centered = false
+texture = ExtResource("moon_hall_6")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_6/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(2.12, 2.83)
+texture = ExtResource("moon_hall_6_shadow")
+
+[node name="moon_hall_7" type="Node2D" parent="."]
+position = Vector2(667, 588)
+metadata/parallax = 10.83
+
+[node name="Art" type="Sprite2D" parent="moon_hall_7"]
+centered = false
+texture = ExtResource("moon_hall_7")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_7/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(1.95, 2.60)
+texture = ExtResource("moon_hall_7_shadow")
+
+[node name="moon_left_pavilion" type="Node2D" parent="."]
+position = Vector2(542, 670)
+metadata/parallax = 17.72
+
+[node name="Art" type="Sprite2D" parent="moon_left_pavilion"]
+centered = false
+texture = ExtResource("moon_left_pavilion")
+
+[node name="Shadow" type="Sprite2D" parent="moon_left_pavilion/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.19, 4.25)
+texture = ExtResource("moon_left_pavilion_shadow")
+
+[node name="moon_hall_9" type="Node2D" parent="."]
+position = Vector2(848, 541)
+metadata/parallax = 8.42
+
+[node name="Art" type="Sprite2D" parent="moon_hall_9"]
+centered = false
+texture = ExtResource("moon_hall_9")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_9/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(1.52, 2.02)
+texture = ExtResource("moon_hall_9_shadow")
+
+[node name="moon_hall_10" type="Node2D" parent="."]
+position = Vector2(1032, 669)
+metadata/parallax = 17.58
+
+[node name="Art" type="Sprite2D" parent="moon_hall_10"]
+centered = false
+texture = ExtResource("moon_hall_10")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_10/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.16, 4.22)
+texture = ExtResource("moon_hall_10_shadow")
+
+[node name="moon_right_pavilion" type="Node2D" parent="."]
+position = Vector2(1338, 481)
+metadata/parallax = 4.68
+
+[node name="Art" type="Sprite2D" parent="moon_right_pavilion"]
+centered = false
+texture = ExtResource("moon_right_pavilion")
+
+[node name="Shadow" type="Sprite2D" parent="moon_right_pavilion/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.84, 1.12)
+texture = ExtResource("moon_right_pavilion_shadow")
+
+[node name="moon_hall_12" type="Node2D" parent="."]
+position = Vector2(1231, 651)
+metadata/parallax = 17.80
+
+[node name="Art" type="Sprite2D" parent="moon_hall_12"]
+centered = false
+texture = ExtResource("moon_hall_12")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_12/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.20, 4.27)
+texture = ExtResource("moon_hall_12_shadow")
+
+[node name="moon_hall_13" type="Node2D" parent="."]
+position = Vector2(746, 676)
+metadata/parallax = 19.75
+
+[node name="Art" type="Sprite2D" parent="moon_hall_13"]
+centered = false
+texture = ExtResource("moon_hall_13")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_13/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.55, 4.74)
+texture = ExtResource("moon_hall_13_shadow")
+
+[node name="moon_hall_14" type="Node2D" parent="."]
+position = Vector2(307, 693)
+metadata/parallax = 20.72
+
+[node name="Art" type="Sprite2D" parent="moon_hall_14"]
+centered = false
+texture = ExtResource("moon_hall_14")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_14/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.73, 4.97)
+texture = ExtResource("moon_hall_14_shadow")
+
+[node name="moon_hall_15" type="Node2D" parent="."]
+position = Vector2(71, 675)
+metadata/parallax = 19.75
+
+[node name="Art" type="Sprite2D" parent="moon_hall_15"]
+centered = false
+texture = ExtResource("moon_hall_15")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_15/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.55, 4.74)
+texture = ExtResource("moon_hall_15_shadow")
+
+[node name="moon_hall_16" type="Node2D" parent="."]
+position = Vector2(1399, 632)
+metadata/parallax = 17.95
+
+[node name="Art" type="Sprite2D" parent="moon_hall_16"]
+centered = false
+texture = ExtResource("moon_hall_16")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_16/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.23, 4.31)
+texture = ExtResource("moon_hall_16_shadow")
+
+[node name="moon_hall_17" type="Node2D" parent="."]
+position = Vector2(-12, 682)
+metadata/parallax = 20.88
+
+[node name="Art" type="Sprite2D" parent="moon_hall_17"]
+centered = false
+texture = ExtResource("moon_hall_17")
+
+[node name="Shadow" type="Sprite2D" parent="moon_hall_17/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(3.76, 5.01)
+texture = ExtResource("moon_hall_17_shadow")
+
+[node name="moon_wall" type="Node2D" parent="."]
+position = Vector2(-12, 771)
+metadata/parallax = 23.00
+
+[node name="Art" type="Sprite2D" parent="moon_wall"]
+centered = false
+texture = ExtResource("moon_wall")
+
+[node name="Shadow" type="Sprite2D" parent="moon_wall/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(4.14, 5.52)
+texture = ExtResource("moon_wall_shadow")

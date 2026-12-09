@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/snow_base.webp" id="snow_base"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/snow_pavilion.webp" id="snow_pavilion"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/snow_pavilion_shadow.webp" id="snow_pavilion_shadow"]
+
+[node name="snow" type="Node2D"]
+
+[node name="Sky" type="Sprite2D" parent="."]
+centered = false
+texture = ExtResource("snow_base")
+
+[node name="snow_pavilion" type="Node2D" parent="."]
+position = Vector2(1273, 502)
+metadata/parallax = 5.00
+
+[node name="Art" type="Sprite2D" parent="snow_pavilion"]
+centered = false
+texture = ExtResource("snow_pavilion")
+
+[node name="Shadow" type="Sprite2D" parent="snow_pavilion/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.90, 1.20)
+texture = ExtResource("snow_pavilion_shadow")

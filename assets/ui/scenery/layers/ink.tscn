@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/ink_base.webp" id="ink_base"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/ink_far_tower.webp" id="ink_far_tower"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/ink_far_tower_shadow.webp" id="ink_far_tower_shadow"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/ink_pavilion.webp" id="ink_pavilion"]
+[ext_resource type="Texture2D" path="res://assets/ui/scenery/layers/ink_pavilion_shadow.webp" id="ink_pavilion_shadow"]
+
+[node name="ink" type="Node2D"]
+
+[node name="Sky" type="Sprite2D" parent="."]
+centered = false
+texture = ExtResource("ink_base")
+
+[node name="ink_far_tower" type="Node2D" parent="."]
+position = Vector2(1024, 240)
+metadata/parallax = 3.00
+
+[node name="Art" type="Sprite2D" parent="ink_far_tower"]
+centered = false
+texture = ExtResource("ink_far_tower")
+
+[node name="Shadow" type="Sprite2D" parent="ink_far_tower/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(0.54, 0.72)
+texture = ExtResource("ink_far_tower_shadow")
+
+[node name="ink_pavilion" type="Node2D" parent="."]
+position = Vector2(917, 177)
+metadata/parallax = 9.00
+
+[node name="Art" type="Sprite2D" parent="ink_pavilion"]
+centered = false
+texture = ExtResource("ink_pavilion")
+
+[node name="Shadow" type="Sprite2D" parent="ink_pavilion/Art"]
+centered = false
+show_behind_parent = true
+position = Vector2(1.62, 2.16)
+texture = ExtResource("ink_pavilion_shadow")

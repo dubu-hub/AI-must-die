@@ -1,0 +1,9 @@
+.godot/
+**/.godot/
+__pycache__/
+*.py[cod]
+/build/
+/export.cfg
+.DS_Store
+Thumbs.db
+desktop.ini
